@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050713">
+<meta name="description" content="An independent thought experiment exploring dimensional perception and higher-dimensional geometry.">
+<title>BEYOND OUR VIEW — M.S. Leo</title>
+<style>
+:root{--bg:#050713;--ink:#edf5ff;--muted:#a6b5d1;--cyan:#79f2ed;--blue:#719dff;--violet:#b9a2ff;--gold:#ffdca1;--line:#263452}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-2;background:radial-gradient(ellipse at 18% 12%,#172b52 0,transparent 36%),radial-gradient(ellipse at 86% 36%,#24194a 0,transparent 34%),linear-gradient(145deg,#050713,#080d1c 55%,#070817)}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.24;background-image:radial-gradient(1px 1px at 8% 17%,#fff 98%,transparent),radial-gradient(1px 1px at 77% 13%,#b9e8ff 98%,transparent),radial-gradient(1.5px 1.5px at 45% 66%,#fff 98%,transparent),radial-gradient(1px 1px at 91% 79%,#fff 98%,transparent),radial-gradient(1px 1px at 21% 85%,#b9e8ff 98%,transparent);background-size:290px 240px,350px 280px,410px 330px,270px 310px,390px 270px}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,91%);margin:auto}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff18}.logo{font-size:.83rem;font-weight:900;letter-spacing:.2em}.logo span{color:var(--cyan)}.links{display:flex;gap:25px;color:#b5c2dc;font-size:.87rem}.links a:hover{color:var(--cyan)}
+.hero{min-height:670px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px;padding:64px 0 85px;position:relative}.eyebrow{color:var(--cyan);font-size:.73rem;letter-spacing:.23em;text-transform:uppercase;font-weight:800}.hero h1{font-size:clamp(3.3rem,7vw,6.8rem);line-height:.94;letter-spacing:-.075em;margin:22px 0}.hero h1 em{font-style:normal;background:linear-gradient(100deg,var(--cyan),#a8c4ff 55%,var(--violet));background-clip:text;color:transparent}.hero p{font-size:1.12rem;color:var(--muted);max-width:570px}.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:25px}.chip{border:1px solid #7e9acb55;background:#9bbaff0b;border-radius:99px;padding:6px 12px;color:#d5e4ff;font-size:.77rem}
+.art{height:440px;display:grid;place-items:center;position:relative}.orb{width:min(390px,82vw);aspect-ratio:1;border-radius:50%;position:relative;background:radial-gradient(circle at 35% 30%,#7ef8e9 0,#547ad9 10%,#302b72 31%,#111a42 57%,#070b1d 72%);box-shadow:0 0 45px #4b8dff42,0 0 120px #7a59ff2c,inset -30px -30px 65px #02040c;animation:float 8s ease-in-out infinite}.orb:before,.orb:after{content:"";position:absolute;inset:9%;border:1px solid #a9f9ff9c;border-radius:50%;transform:rotateX(68deg) rotateZ(-24deg);box-shadow:0 0 20px #76e8ff45}.orb:after{inset:-3%;transform:rotateY(68deg) rotateZ(28deg);border-color:#c6aaff88}.orbit{position:absolute;width:110%;height:42%;border:1px solid #9adfff7a;border-radius:50%;transform:rotate(-25deg);filter:drop-shadow(0 0 7px #73dfff)}.node{position:absolute;width:10px;height:10px;border-radius:50%;background:#e7ffff;box-shadow:0 0 20px 5px #75e9ff;top:16%;right:17%}.art-label{position:absolute;bottom:6px;right:4px;color:#8396bb;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}
+.corner-credit{position:fixed;right:17px;bottom:14px;z-index:5;background:#0b1222c9;border:1px solid #8aa9d944;backdrop-filter:blur(12px);border-radius:99px;padding:7px 12px;color:#d7e5ff;font-size:.72rem;letter-spacing:.06em;box-shadow:0 5px 25px #0006}.corner-credit b{color:var(--cyan);font-weight:700}
+.notice{border:1px solid #e5bd7355;background:linear-gradient(100deg,#35291877,#141a2a);border-radius:14px;padding:15px 18px;color:#e7dfd0;font-size:.91rem;margin:0 0 20px}.notice strong{color:var(--gold)}
+.section{padding:92px 0;border-top:1px solid #ffffff18}.section-head{max-width:750px;margin-bottom:34px}.section h2{font-size:clamp(2rem,4.4vw,3.6rem);letter-spacing:-.055em;line-height:1.08;margin:12px 0 16px}.lead{color:var(--muted);font-size:1.08rem}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{padding:24px;border:1px solid #8ca8d32b;background:linear-gradient(145deg,#15213bba,#0b1223d9);border-radius:18px;transition:.25s;min-height:190px}.card:hover{transform:translateY(-5px);border-color:#79f2ed88;box-shadow:0 15px 45px #0005}.num{color:var(--cyan);font-size:.75rem;letter-spacing:.15em;font-weight:800}.card h3{margin:12px 0 7px;font-size:1.15rem}.card p{color:var(--muted);font-size:.93rem;margin:0}.split{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel{border:1px solid #8ca8d32b;background:#0d1629c9;border-radius:18px;padding:25px}.panel h3{margin-top:0}.panel p{color:var(--muted)}
+.dimension-visual{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:30px 0}.dim{background:#0c1426;border:1px solid var(--line);border-radius:16px;text-align:center;padding:18px 10px}.dim svg{width:100%;max-width:140px;height:105px}.dim b{display:block;margin-top:5px}.dim span{font-size:.8rem;color:var(--muted)}
+details{border:1px solid #8ca8d32b;border-radius:14px;background:#0c1425;margin:11px 0;padding:17px 20px}summary{cursor:pointer;font-weight:700}summary::marker{color:var(--cyan)}details p{color:var(--muted);margin-bottom:2px}.status{display:inline-block;font-size:.68rem;text-transform:uppercase;letter-spacing:.12em;color:var(--cyan);font-weight:800;margin-bottom:8px}.status.gold{color:var(--gold)}.status.purple{color:var(--violet)}
+.quote{font-size:clamp(1.35rem,3vw,2.2rem);line-height:1.35;letter-spacing:-.03em;border-left:2px solid var(--cyan);padding:6px 0 6px 24px;margin:35px 0;color:#e6f1ff}.footer{padding:40px 0 80px;border-top:1px solid #ffffff18;color:#91a1bd;font-size:.85rem}.footer strong{color:#dbe9ff}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-14px) rotate(3deg)}}
+@media(max-width:780px){.hero{grid-template-columns:1fr;padding-top:60px;min-height:auto}.art{height:340px;grid-row:1}.orb{width:280px}.hero-copy{grid-row:2}.cards{grid-template-columns:1fr}.split{grid-template-columns:1fr}.links{gap:12px;font-size:.76rem}.nav{height:auto;min-height:72px;flex-wrap:wrap;padding:16px 0}.section{padding:65px 0}}
+@media(max-width:430px){.links{width:100%;overflow:auto;padding:8px 0}.dimension-visual{gap:7px}.dim{padding:12px 5px}.dim span{font-size:.7rem}.corner-credit{right:10px;bottom:10px}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<nav class="nav"><a class="logo" href="#top">BEYOND<span> / </span>OUR VIEW</a><div class="links"><a href="#idea">The idea</a><a href="#dimensions">Dimensions</a><a href="#geometry">Geometry</a><a href="#science">Science check</a></div></nav>
+</header>
+<main id="top" class="wrap">
+<section class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow">An independent dimensional thought experiment</div>
+    <h1>What if we<br>see only a<br><em>part?</em></h1>
+    <p>We experience a three-dimensional world. But could the limits of our perception mean that reality has more dimensions than we can directly experience?</p>
+    <div class="chips"><span class="chip">Dimensional perception</span><span class="chip">Higher geometry</span><span class="chip">Open questions</span></div>
+  </div>
+  <div class="art" aria-label="Abstract glowing geometric orb illustration"><div class="orb"><div class="orbit"></div><div class="node"></div></div><div class="art-label">Beyond familiar dimensions</div></div>
+</section>
+<div class="notice"><strong>Scientific honesty:</strong> This website presents a thought experiment, not a proven theory. It does not claim that higher-dimensional beings exist or that our universe has a confirmed 4D shape.</div>
+<section class="section" id="idea">
+  <div class="section-head"><div class="eyebrow">01 / The central thought</div><h2>Could perception have a dimensional limit?</h2><p class="lead">A hypothetical observer confined to two spatial dimensions would have a different experience of reality from us. This raises a question: might our own three-dimensional perspective also be limited?</p></div>
+  <div class="cards">
+    <article class="card"><div class="num">A — TWO DIMENSIONS</div><h3>A different viewpoint</h3><p>A hypothetical 2D observer would have two independent spatial directions, with no separate direction corresponding to height.</p></article>
+    <article class="card"><div class="num">B — THREE DIMENSIONS</div><h3>Our familiar world</h3><p>We experience length, width and height. We can represent lower-dimensional shapes, but a drawing is not the same thing as the world it represents.</p></article>
+    <article class="card"><div class="num">C — THE QUESTION</div><h3>Could there be more?</h3><p>Could a fourth independent spatial direction exist, even if we cannot directly picture or move through it?</p></article>
+  </div>
+</section>
+<section class="section" id="dimensions">
+ <div class="section-head"><div class="eyebrow">02 / Representation and reality</div><h2>We can represent what we cannot directly experience</h2><p class="lead">A drawing can represent a 2D shape. A model or projection can represent a 3D object. Mathematics lets us describe 4D geometry too — without turning a 3D picture into a real 4D object.</p></div>
+ <div class="dimension-visual">
+  <div class="dim"><svg viewBox="0 0 140 105" aria-label="Line"><path d="M18 53 H122" stroke="#79f2ed" stroke-width="4" stroke-linecap="round"/></svg><b>1D</b><span>A line representation</span></div>
+  <div class="dim"><svg viewBox="0 0 140 105" aria-label="Square"><rect x="28" y="18" width="84" height="68" fill="none" stroke="#79f2ed" stroke-width="3"/></svg><b>2D</b><span>A flat shape</span></div>
+  <div class="dim"><svg viewBox="0 0 140 105" aria-label="Cube projection"><g fill="none" stroke="#79f2ed" stroke-width="2.5"><path d="M25 35 70 12 115 35 70 58Z M25 35V82L70 103V58 M115 35V82L70 103"/></g></svg><b>3D</b><span>A 2D drawing of a cube</span></div>
+ </div>
+ <div class="quote">A representation of a dimension is not the same as direct access to that dimension.</div>
+ <div class="panel"><h3>The hypothetical observer</h3><p>If a 4D observer existed, could it perceive aspects of our 3D world that we cannot? This is a conditional question — not a claim that such observers exist or that we know what they would perceive.</p></div>
+</section>
+<section class="section" id="geometry">
+ <div class="section-head"><div class="eyebrow">03 / A geometric analogy</div><h2>What might a higher-dimensional view look like?</h2><p class="lead">A circle can help us think about a sphere in one higher spatial dimension. Extending that analogy invites us to ask how our 3D space might be described from a hypothetical 4D viewpoint.</p></div>
+ <div class="split">
+  <div class="panel"><span class="status">The idea</span><h3>A larger geometric picture</h3><p>Perhaps a higher-dimensional description could connect parts of our familiar space in ways that are difficult to imagine from within 3D.</p></div>
+  <div class="panel"><span class="status gold">Not a conclusion</span><h3>No shape assumed</h3><p>This analogy does not establish that our universe is the surface of a 4D sphere, or specify whether it is finite, infinite, curved or embedded in a larger space.</p></div>
+ </div>
+ <p class="lead" style="margin-top:22px">Related mathematics includes the <strong>3-sphere</strong>, a three-dimensional analogue of the surface of an ordinary sphere. Whether that geometry describes our universe is a separate scientific question.</p>
+</section>
+<section class="section" id="questions">
+ <div class="section-head"><div class="eyebrow">04 / Questions worth investigating</div><h2>Don't close the questions too early.</h2><p class="lead">These are the questions this thought experiment needs to face.</p></div>
+ <details open><summary>Would a lower-dimensional observer detect us?</summary><p>Not necessarily be completely unaware. If a 3D object intersected a 2D world, the intersection could create effects detectable within that world. The exact result depends on the model.</p></details>
+ <details><summary>Would a higher-dimensional object be invisible to us?</summary><p>Not automatically. If it interacted with our 3D space, some effects might be detectable. We cannot assume invisibility or total separation.</p></details>
+ <details><summary>Could higher dimensions make infinity finite?</summary><p>No general rule says they would. An infinite plane remains infinite even when embedded in 3D space.</p></details>
+ <details><summary>Does cosmic expansion mean space moves through another dimension?</summary><p>No. In standard cosmology, expansion describes changing distances within space; it does not require an external direction for the universe to expand into.</p></details>
+</section>
+<section class="section" id="science">
+ <div class="section-head"><div class="eyebrow">05 / The science check</div><h2>Separate mathematics, theory and evidence.</h2><p class="lead">A serious idea should make clear what is known, what is proposed, and what remains unknown.</p></div>
+ <div class="cards">
+  <article class="card"><span class="status">Established mathematics</span><h3>Higher-dimensional geometry</h3><p>Mathematics can consistently describe spaces with more than three dimensions.</p></article>
+  <article class="card"><span class="status purple">Existing theoretical research</span><h3>Extra spatial dimensions</h3><p>Some physics frameworks investigate additional dimensions. Their existence has not been experimentally confirmed.</p></article>
+  <article class="card"><span class="status gold">Unconfirmed</span><h3>Higher-dimensional beings</h3><p>There is no established evidence that beings inhabit extra spatial dimensions.</p></article>
+ </div>
+ <div class="notice" style="margin-top:20px"><strong>What would strengthen the hypothesis?</strong> Clear definitions, a mathematical model, predictions that differ from existing explanations, and possible observations that could test those predictions.</div>
+</section>
+<section class="section">
+ <div class="eyebrow">06 / The invitation</div><h2>Question it. Test it. Improve it.</h2><p class="lead">The goal is not to announce a discovery. It is to explore a question carefully, learn the mathematics behind it, compare it with existing physics, and welcome criticism.</p>
+ <div class="quote">Curiosity opens the door. Evidence tells us what is on the other side.</div>
+ <p class="small" style="color:#94a6c6">An independent educational thought experiment — not a peer-reviewed scientific theory or a claim of experimental discovery.</p>
+</section>
+</main>
+<footer class="footer"><div class="wrap"><strong>BEYOND OUR VIEW</strong><br>Exploring dimensional perception and geometry.<br><span style="color:#7185a8">A work in progress. Built to invite questions, not to claim certainty.</span></div></footer>
+<div class="corner-credit">A thought by <b>M.S. Leo</b></div>
+</body>
+</html>
